@@ -1,5 +1,5 @@
 
-###requestLayout，invalidate，postInvalidate
+###requestLayout，invalidate，postInvalidate的分析
 ######invalidate
 view的方法：invalidate
 	public void invalidate(Rect dirty) {
